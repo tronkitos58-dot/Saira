@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="calculadora">
+    <!-- Pantalla donde se muestran los números y resultados -->
+    <div class="pantalla">
+      <div id="operacion-anterior" class="operacion-anterior"></div>
+      <div id="pantalla-actual" class="pantalla-actual">0</div>
+    </div>
+
+    <!-- Botones de la calculadora -->
+    <div class="botones">
+      <button class="btn btn-gris" onclick="limpiarTodo()">AC</button>
+      <button class="btn btn-gris" onclick="borrarUltimo()">DEL</button>
+      <button class="btn btn-gris" onclick="agregarOperador('%')">%</button>
+      <button class="btn btn-naranja" onclick="agregarOperador('/')">÷</button>
+
+      <button class="btn" onclick="agregarNumero('7')">7</button>
+      <button class="btn" onclick="agregarNumero('8')">8</button>
+      <button class="btn" onclick="agregarNumero('9')">9</button>
+      <button class="btn btn-naranja" onclick="agregarOperador('*')">×</button>
+
+      <button class="btn" onclick="agregarNumero('4')">4</button>
+      <button class="btn" onclick="agregarNumero('5')">5</button>
+      <button class="btn" onclick="agregarNumero('6')">6</button>
+      <button class="btn btn-naranja" onclick="agregarOperador('-')">−</button>
+
+      <button class="btn" onclick="agregarNumero('1')">1</button>
+      <button class="btn" onclick="agregarNumero('2')">2</button>
+      <button class="btn" onclick="agregarNumero('3')">3</button>
+      <button class="btn btn-naranja" onclick="agregarOperador('+')">+</button>
+
+      <button class="btn btn-cero" onclick="agregarNumero('0')">0</button>
+      <button class="btn" onclick="agregarNumero('.')">.</button>
+      <button class="btn btn-igual" onclick="calcularResultado()">=</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
